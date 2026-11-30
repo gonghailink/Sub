@@ -5,6 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇨 SC 01 - 公海节点
+  type: vless
+  server: 154.197.64.252
+  port: 443
+  uuid: 0d46fdf1-0dc5-4a71-8dfc-8f68ff6aab66
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: worker3.reviso4655.workers.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: worker3.reviso4655.workers.dev
+- name: 🇸🇨 SC 02 - 公海节点
   type: ss
   server: 45.207.207.25
   port: 443
@@ -17,11 +31,13 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇸🇨 SC 01 - 公海节点
+  - 🇸🇨 SC 02 - 公海节点
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇸🇨 SC 01 - 公海节点
+  - 🇸🇨 SC 02 - 公海节点
 rules:
 - MATCH,PROXIES
