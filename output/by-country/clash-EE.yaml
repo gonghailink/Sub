@@ -4,31 +4,29 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇭 TH 01 (家宽) - 公海节点
+- name: 🇪🇪 EE 01 - 公海节点
   type: vless
-  server: 188.114.97.1
-  port: 443
-  uuid: 7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311
+  server: 82.47.22.201
+  port: 8443
+  uuid: b59f2a1e-e9a0-4faf-b04f-196a3ddabff3
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: orc.a56.me
-  network: ws
-  ws-opts:
-    path: /cdnws
-    headers:
-      Host: orc.a56.me
+  reality-opts:
+    public-key: B5-zPBBAI-UATY7rSvoggM1T65h9CfVw7yBluBNd-yI
+  servername: ee.aksay.pro
+  client-fingerprint: edge
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇹🇭 TH 01 (家宽) - 公海节点
+  - 🇪🇪 EE 01 - 公海节点
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇭 TH 01 (家宽) - 公海节点
+  - 🇪🇪 EE 01 - 公海节点
 rules:
 - MATCH,PROXIES
