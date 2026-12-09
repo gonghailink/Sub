@@ -16,26 +16,27 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
 - name: 🇦🇹 AT 02 - 公海节点
-  type: ss
-  server: leviko-at4270.shopingggg.ir
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇹 AT 03 - 公海节点
-  type: vless
-  server: 185.175.58.196
-  port: 443
-  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+  type: vmess
+  server: 154.47.19.225
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: v5-4b5.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: v5-4b5.pages.dev
+  servername: xmfhlpy.com
+- name: 🇦🇹 AT 03 - 公海节点
+  type: vmess
+  server: 154.47.19.225
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇦🇹 AT 04 - 公海节点
   type: vmess
   server: 154.47.19.225
@@ -70,13 +71,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇦🇹 AT 07 - 公海节点
-  type: ss
-  server: 82.110.60.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇹 AT 08 - 公海节点
   type: vmess
   server: 154.47.19.225
   port: 1270
@@ -87,13 +81,24 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇦🇹 AT 09 - 公海节点
+- name: 🇦🇹 AT 08 - 公海节点
   type: ss
   server: 82.110.60.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇦🇹 AT 09 - 公海节点
+  type: vmess
+  server: 154.47.19.225
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇦🇹 AT 10 - 公海节点
   type: vmess
   server: 154.47.19.225
@@ -106,12 +111,16 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
 - name: 🇦🇹 AT 11 - 公海节点
-  type: ss
-  server: 152.53.1.57
-  port: 8388
-  cipher: chacha20-ietf-poly1305
-  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
+  type: vmess
+  server: 154.47.19.225
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
 - name: 🇦🇹 AT 12 - 公海节点
   type: vmess
   server: 154.47.19.225
@@ -135,16 +144,12 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
 - name: 🇦🇹 AT 14 - 公海节点
-  type: vmess
-  server: 154.47.19.225
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 152.53.1.57
+  port: 8388
+  cipher: chacha20-ietf-poly1305
+  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 - name: 🇦🇹 AT 15 - 公海节点
   type: vmess
   server: 154.47.19.225
@@ -157,16 +162,19 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
 - name: 🇦🇹 AT 16 - 公海节点
-  type: vmess
-  server: 154.47.19.225
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: leviko-at4270.shopingggg.ir
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
+- name: 🇦🇹 AT 17 - 公海节点
+  type: ss
+  server: 82.110.60.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -188,6 +196,7 @@ proxy-groups:
   - 🇦🇹 AT 14 - 公海节点
   - 🇦🇹 AT 15 - 公海节点
   - 🇦🇹 AT 16 - 公海节点
+  - 🇦🇹 AT 17 - 公海节点
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -209,5 +218,6 @@ proxy-groups:
   - 🇦🇹 AT 14 - 公海节点
   - 🇦🇹 AT 15 - 公海节点
   - 🇦🇹 AT 16 - 公海节点
+  - 🇦🇹 AT 17 - 公海节点
 rules:
 - MATCH,PROXIES
