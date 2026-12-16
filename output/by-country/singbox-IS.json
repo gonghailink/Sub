@@ -6,16 +6,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇧🇩 BD 01 - 公海节点",
-        "🇧🇩 BD 02 - 公海节点"
+        "🇮🇸 IS 01 - 公海节点",
+        "🇮🇸 IS 02 - 公海节点"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇧🇩 BD 01 - 公海节点",
-        "🇧🇩 BD 02 - 公海节点"
+        "🇮🇸 IS 01 - 公海节点",
+        "🇮🇸 IS 02 - 公海节点"
       ],
       "url": "https://www.google.com/generate_204"
     },

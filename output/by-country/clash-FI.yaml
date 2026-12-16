@@ -5,20 +5,18 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 FI 01 - 公海节点
-  type: ss
-  server: 213.176.92.148
-  port: 40647
-  cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+  type: vless
+  server: 95.216.27.15
+  port: 2054
+  uuid: 68015e8f-7a89-458d-88e0-fb31d607c3e0
   udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM
+  servername: www.google.com
+  client-fingerprint: chrome
 - name: 🇫🇮 FI 02 - 公海节点
-  type: ss
-  server: fnq1.sublinkplas.ir
-  port: 53731
-  cipher: chacha20-ietf-poly1305
-  password: gB12cJeOH0lxBKr_vfAyOvfNDoFnLoag
-  udp: true
-- name: 🇫🇮 FI 03 - 公海节点
   type: vless
   server: 65.109.182.74
   port: 8585
@@ -26,6 +24,13 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
+- name: 🇫🇮 FI 03 - 公海节点
+  type: ss
+  server: 213.176.92.148
+  port: 40647
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+  udp: true
 - name: 🇫🇮 FI 04 - 公海节点
   type: vless
   server: 65.109.182.74
@@ -44,6 +49,14 @@ proxies:
   skip-cert-verify: true
 - name: 🇫🇮 FI 06 - 公海节点
   type: vless
+  server: 65.109.182.74
+  port: 8585
+  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇫🇮 FI 07 - 公海节点
+  type: vless
   server: 95.216.27.15
   port: 2054
   uuid: 68015e8f-7a89-458d-88e0-fb31d607c3e0
@@ -54,6 +67,36 @@ proxies:
     public-key: Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM
   servername: www.google.com
   client-fingerprint: chrome
+- name: 🇫🇮 FI 08 - 公海节点
+  type: vless
+  server: walletcentral.newbuzideas.org
+  port: 443
+  uuid: 3245bd1b-dad2-4148-9a23-faa461089239
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: walletcentral.newbuzideas.org
+  network: ws
+  ws-opts:
+    path: /media/ws/
+    headers:
+      Host: walletcentral.newbuzideas.org
+- name: 🇫🇮 FI 09 - 公海节点
+  type: vless
+  server: 65.109.182.74
+  port: 8585
+  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇫🇮 FI 10 - 公海节点
+  type: vless
+  server: 65.109.182.74
+  port: 8585
+  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
+  udp: true
+  tls: false
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -65,6 +108,10 @@ proxy-groups:
   - 🇫🇮 FI 04 - 公海节点
   - 🇫🇮 FI 05 - 公海节点
   - 🇫🇮 FI 06 - 公海节点
+  - 🇫🇮 FI 07 - 公海节点
+  - 🇫🇮 FI 08 - 公海节点
+  - 🇫🇮 FI 09 - 公海节点
+  - 🇫🇮 FI 10 - 公海节点
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -76,5 +123,9 @@ proxy-groups:
   - 🇫🇮 FI 04 - 公海节点
   - 🇫🇮 FI 05 - 公海节点
   - 🇫🇮 FI 06 - 公海节点
+  - 🇫🇮 FI 07 - 公海节点
+  - 🇫🇮 FI 08 - 公海节点
+  - 🇫🇮 FI 09 - 公海节点
+  - 🇫🇮 FI 10 - 公海节点
 rules:
 - MATCH,PROXIES
