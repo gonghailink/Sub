@@ -30,7 +30,7 @@ proxies:
   client-fingerprint: firefox
 - name: 🇳🇱 荷兰 (Netherlands) 03 (家宽) - 公海节点
   type: vless
-  server: 162.159.152.4
+  server: 162.159.153.4
   port: 443
   uuid: f2a73750-3087-48ff-a763-1348c15dce68
   udp: true
