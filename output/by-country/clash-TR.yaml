@@ -34,15 +34,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇹🇷 土耳其 (Turkey) 04 - 公海节点
-  type: vless
-  server: 5.78.27.123
-  port: 443
-  uuid: 7b7eb5c3-dc0c-4001-ac34-1aabea0cbe30
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: rcnlhy.qevdul.ir
-- name: 🇹🇷 土耳其 (Turkey) 05 - 公海节点
   type: vmess
   server: 168.222.66.15
   port: 11371
@@ -53,6 +44,13 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇹🇷 土耳其 (Turkey) 05 - 公海节点
+  type: ss
+  server: 168.222.66.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇹🇷 土耳其 (Turkey) 06 - 公海节点
   type: vmess
   server: 168.222.66.17
@@ -65,6 +63,13 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇹🇷 土耳其 (Turkey) 07 - 公海节点
+  type: ss
+  server: trtn.fusetea.ir
+  port: 4050
+  cipher: chacha20-ietf-poly1305
+  password: H9vW7oL8UTevqoEvAZDf_iMhDY9QsleA
+  udp: true
+- name: 🇹🇷 土耳其 (Turkey) 08 - 公海节点
   type: vmess
   server: 168.222.66.17
   port: 1270
@@ -75,13 +80,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇹🇷 土耳其 (Turkey) 08 - 公海节点
-  type: ss
-  server: 168.222.66.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
