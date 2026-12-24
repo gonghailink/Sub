@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - 公海节点
   type: vless
-  server: 172.67.156.147
+  server: 188.114.96.3
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
@@ -15,54 +15,23 @@ proxies:
   servername: jp3.yohototo.top
   network: ws
   ws-opts:
-    path: /tyxyws#TELEGRAM—MARAMBASHI—MARAMBASHI—MARAMBASHI—MARAMBASHI?ed=2560
+    path: /tyxyws
     headers:
       Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 02 - 公海节点
-  type: vmess
-  server: 104.17.147.222
-  port: 80
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /ws?ed=2048
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 (Other) 03 - 公海节点
-  type: vmess
-  server: 172.66.203.67
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: vmess.lbw666.dpdns.org
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 (Other) 04 - 公海节点
   type: vless
-  server: 104.21.84.217
+  server: 162.159.249.219
   port: 443
-  uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
+  uuid: b538377e-c372-414d-bd02-becfed21852f
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ws.holograms.media
+  servername: shazam.wbciran.com
   network: ws
   ws-opts:
-    path: /ws#TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
+    path: /trn7TJz
     headers:
-      Host: ws.holograms.media
+      Host: shazam.wbciran.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -70,8 +39,6 @@ proxy-groups:
   - AUTO
   - 🌐 其他地区 (Other) 01 - 公海节点
   - 🌐 其他地区 (Other) 02 - 公海节点
-  - 🌐 其他地区 (Other) 03 - 公海节点
-  - 🌐 其他地区 (Other) 04 - 公海节点
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -79,7 +46,5 @@ proxy-groups:
   proxies:
   - 🌐 其他地区 (Other) 01 - 公海节点
   - 🌐 其他地区 (Other) 02 - 公海节点
-  - 🌐 其他地区 (Other) 03 - 公海节点
-  - 🌐 其他地区 (Other) 04 - 公海节点
 rules:
 - MATCH,PROXIES
