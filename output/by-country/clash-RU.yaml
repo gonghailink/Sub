@@ -25,20 +25,6 @@ proxies:
     path: /session-ws
     headers:
       Host: cdn.playremote.stream
-- name: 🇷🇺 俄罗斯 (Russia) 03 - 公海节点
-  type: vless
-  server: 91.215.42.128
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: cdn.dobrotogether.fun
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: cdn.dobrotogether.fun
 proxy-groups:
 - name: PROXIES
   type: select
@@ -46,7 +32,6 @@ proxy-groups:
   - AUTO
   - 🇷🇺 俄罗斯 (Russia) 01 - 公海节点
   - 🇷🇺 俄罗斯 (Russia) 02 - 公海节点
-  - 🇷🇺 俄罗斯 (Russia) 03 - 公海节点
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -54,6 +39,5 @@ proxy-groups:
   proxies:
   - 🇷🇺 俄罗斯 (Russia) 01 - 公海节点
   - 🇷🇺 俄罗斯 (Russia) 02 - 公海节点
-  - 🇷🇺 俄罗斯 (Russia) 03 - 公海节点
 rules:
 - MATCH,PROXIES
