@@ -6,39 +6,6 @@ log-level: info
 proxies:
 - name: 🇪🇪 EE 01 - 公海节点
   type: vmess
-  server: 158.173.197.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇪🇪 EE 02 - 公海节点
-  type: vmess
-  server: 158.173.197.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 158.173.197.8
-- name: 🇪🇪 EE 03 - 公海节点
-  type: vmess
-  server: 158.173.197.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 158.173.197.6
-- name: 🇪🇪 EE 04 - 公海节点
-  type: vmess
   server: 158.173.197.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -48,9 +15,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇪🇪 EE 05 - 公海节点
+- name: 🇪🇪 EE 02 - 公海节点
   type: vmess
-  server: 158.173.197.15
+  server: 158.173.197.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -59,7 +26,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇪🇪 EE 06 - 公海节点
+- name: 🇪🇪 EE 03 - 公海节点
   type: ss
   server: 158.173.197.18
   port: 19999
@@ -74,9 +41,6 @@ proxy-groups:
   - 🇪🇪 EE 01 - 公海节点
   - 🇪🇪 EE 02 - 公海节点
   - 🇪🇪 EE 03 - 公海节点
-  - 🇪🇪 EE 04 - 公海节点
-  - 🇪🇪 EE 05 - 公海节点
-  - 🇪🇪 EE 06 - 公海节点
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -85,8 +49,5 @@ proxy-groups:
   - 🇪🇪 EE 01 - 公海节点
   - 🇪🇪 EE 02 - 公海节点
   - 🇪🇪 EE 03 - 公海节点
-  - 🇪🇪 EE 04 - 公海节点
-  - 🇪🇪 EE 05 - 公海节点
-  - 🇪🇪 EE 06 - 公海节点
 rules:
 - MATCH,PROXIES

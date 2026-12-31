@@ -22,6 +22,42 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: v5p.sabermusic.ir
+- name: 🇮🇷 IR 03 - 公海节点
+  type: vless
+  server: 5.61.28.51
+  port: 443
+  uuid: eaeb9077-b90c-45e3-a52c-da847f5f86d7
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: v5p.sabermusic.ir
+- name: 🇮🇷 IR 04 - 公海节点
+  type: vless
+  server: 5.61.28.51
+  port: 443
+  uuid: eaeb9077-b90c-45e3-a52c-da847f5f86d7
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: v5p.sabermusic.ir
+- name: 🇮🇷 IR 05 - 公海节点
+  type: vless
+  server: 5.61.28.51
+  port: 443
+  uuid: eaeb9077-b90c-45e3-a52c-da847f5f86d7
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: v5p.sabermusic.ir
+- name: 🇮🇷 IR 06 - 公海节点
+  type: vless
+  server: 5.61.28.51
+  port: 443
+  uuid: eaeb9077-b90c-45e3-a52c-da847f5f86d7
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: v5p.sabermusic.ir
 proxy-groups:
 - name: PROXIES
   type: select
@@ -29,6 +65,10 @@ proxy-groups:
   - AUTO
   - 🇮🇷 IR 01 - 公海节点
   - 🇮🇷 IR 02 - 公海节点
+  - 🇮🇷 IR 03 - 公海节点
+  - 🇮🇷 IR 04 - 公海节点
+  - 🇮🇷 IR 05 - 公海节点
+  - 🇮🇷 IR 06 - 公海节点
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -36,5 +76,9 @@ proxy-groups:
   proxies:
   - 🇮🇷 IR 01 - 公海节点
   - 🇮🇷 IR 02 - 公海节点
+  - 🇮🇷 IR 03 - 公海节点
+  - 🇮🇷 IR 04 - 公海节点
+  - 🇮🇷 IR 05 - 公海节点
+  - 🇮🇷 IR 06 - 公海节点
 rules:
 - MATCH,PROXIES
