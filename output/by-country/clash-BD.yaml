@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇧🇩 BD 02 - 公海节点
   type: vmess
   server: 155.117.215.15
@@ -25,7 +25,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇧🇩 BD 03 - 公海节点
   type: vmess
   server: 155.117.215.15
@@ -36,7 +36,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇧🇩 BD 04 - 公海节点
   type: vmess
   server: 155.117.215.8
@@ -61,7 +61,7 @@ proxies:
   servername: ''
 - name: 🇧🇩 BD 06 - 公海节点
   type: vmess
-  server: 155.117.215.8
+  server: 155.117.215.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -69,7 +69,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: 155.117.215.17
 - name: 🇧🇩 BD 07 - 公海节点
   type: vmess
   server: 155.117.215.15
@@ -90,15 +90,15 @@ proxies:
   udp: true
 - name: 🇧🇩 BD 09 - 公海节点
   type: vmess
-  server: 155.117.215.17
-  port: 1270
+  server: 155.117.215.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 155.117.215.17
+  servername: ''
 - name: 🇧🇩 BD 10 - 公海节点
   type: vmess
   server: 155.117.215.8
