@@ -6,12 +6,95 @@ log-level: info
 proxies:
 - name: 🇯🇵 日本 (Japan) 01 - 公海节点
   type: ss
-  server: 8.216.8.176
+  server: 8.216.9.154
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
 - name: 🇯🇵 日本 (Japan) 02 - 公海节点
+  type: ss
+  server: 8.216.9.42
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 03 - 公海节点
+  type: ss
+  server: 8.216.15.30
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 04 - 公海节点
+  type: vmess
+  server: 82.47.148.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇯🇵 日本 (Japan) 05 - 公海节点
+  type: vmess
+  server: 82.47.148.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇯🇵 日本 (Japan) 06 - 公海节点
+  type: vmess
+  server: 82.47.148.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇯🇵 日本 (Japan) 07 - 公海节点
+  type: vless
+  server: 188.34.142.174
+  port: 444
+  uuid: da46ec1f-84ad-4470-866f-010b58357b19
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: 9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev
+- name: 🇯🇵 日本 (Japan) 08 - 公海节点
+  type: vmess
+  server: 82.47.148.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇯🇵 日本 (Japan) 09 - 公海节点
+  type: vmess
+  server: 82.47.148.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇯🇵 日本 (Japan) 10 - 公海节点
   type: vmess
   server: 161.33.20.255
   port: 8880
@@ -23,132 +106,19 @@ proxies:
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: e0856508-d693-450a-a099-455091dc4f25-vm
-    headers:
-      Host: 161.33.20.255
-- name: 🇯🇵 日本 (Japan) 03 - 公海节点
-  type: vmess
-  server: 82.47.148.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇯🇵 日本 (Japan) 04 - 公海节点
-  type: vmess
-  server: 82.47.148.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇯🇵 日本 (Japan) 05 - 公海节点
-  type: ss
-  server: 8.209.249.190
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 06 - 公海节点
-  type: ss
-  server: 82.47.148.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇯🇵 日本 (Japan) 07 - 公海节点
-  type: ss
-  server: 8.216.18.189
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 08 - 公海节点
-  type: vmess
-  server: 163.8.44.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇯🇵 日本 (Japan) 09 - 公海节点
-  type: vmess
-  server: 172.111.146.64
-  port: 80
-  uuid: 05b8c783-7f59-47f9-9923-06a465679f6a
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vmess/
+    path: /e0856508-d693-450a-a099-455091dc4f25-vm
     headers:
       Host: ''
-- name: 🇯🇵 日本 (Japan) 10 - 公海节点
-  type: vmess
-  server: 82.47.148.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇯🇵 日本 (Japan) 11 - 公海节点
-  type: vmess
-  server: 82.47.148.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇯🇵 日本 (Japan) 12 - 公海节点
   type: ss
-  server: 47.74.18.249
+  server: 8.216.6.19
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 🇯🇵 日本 (Japan) 13 - 公海节点
+- name: 🇯🇵 日本 (Japan) 12 - 公海节点
   type: vmess
-  server: 82.47.148.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇯🇵 日本 (Japan) 14 - 公海节点
-  type: vmess
-  server: 82.47.148.35
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇯🇵 日本 (Japan) 15 - 公海节点
-  type: vmess
-  server: 163.8.44.8
+  server: 82.47.148.26
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -157,10 +127,56 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
+- name: 🇯🇵 日本 (Japan) 13 - 公海节点
+  type: ss
+  server: 8.216.8.185
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 14 - 公海节点
+  type: vless
+  server: 89.22.224.146
+  port: 43788
+  uuid: 6fbd9bd1-ccd4-4e2f-a918-a0f871965763
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
+- name: 🇯🇵 日本 (Japan) 15 - 公海节点
+  type: vless
+  server: 37.120.222.70
+  port: 8082
+  uuid: 59c3c1c7-62d0-4707-9d67-5ff9c008591c
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev
 - name: 🇯🇵 日本 (Japan) 16 - 公海节点
   type: vmess
-  server: 82.47.148.17
-  port: 1270
+  server: 82.47.148.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇯🇵 日本 (Japan) 17 - 公海节点
+  type: vmess
+  server: 82.47.148.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -168,31 +184,21 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇯🇵 日本 (Japan) 17 - 公海节点
-  type: ss
-  server: 82.47.148.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇯🇵 日本 (Japan) 18 - 公海节点
-  type: vless
-  server: 104.21.70.21
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  type: vmess
+  server: 82.47.148.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: tyxyws#TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=512
-    headers:
-      Host: jp3.yohototo.top
+  servername: xmfhlpy.com
 - name: 🇯🇵 日本 (Japan) 19 - 公海节点
   type: vmess
-  server: 163.8.44.8
-  port: 1270
+  server: 82.47.148.24
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -210,37 +216,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.47.148.6
+  servername: xmfhlpy.com
 - name: 🇯🇵 日本 (Japan) 21 - 公海节点
-  type: vmess
-  server: 163.8.44.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇯🇵 日本 (Japan) 22 - 公海节点
-  type: vmess
-  server: 82.47.148.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇯🇵 日本 (Japan) 23 - 公海节点
-  type: ss
-  server: 8.216.6.19
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 24 - 公海节点
   type: vmess
   server: 161.33.20.255
   port: 8880
@@ -255,9 +232,69 @@ proxies:
     path: /e0856508-d693-450a-a099-455091dc4f25-vm
     headers:
       Host: ''
-- name: 🇯🇵 日本 (Japan) 25 - 公海节点
+- name: 🇯🇵 日本 (Japan) 22 - 公海节点
   type: vmess
-  server: 82.47.148.24
+  server: 82.47.148.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇯🇵 日本 (Japan) 23 - 公海节点
+  type: ss
+  server: 149.88.103.207
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇯🇵 日本 (Japan) 24 - 公海节点
+  type: ss
+  server: 8.216.4.146
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 25 - 公海节点
+  type: ss
+  server: 8.216.14.94
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 26 - 公海节点
+  type: ss
+  server: 163.8.44.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇯🇵 日本 (Japan) 27 - 公海节点
+  type: ss
+  server: 8.216.14.14
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 28 - 公海节点
+  type: vless
+  server: 5.9.117.252
+  port: 4433
+  uuid: ef286b0e-21ed-4e2b-9110-e2ddc7627892
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: 9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev
+- name: 🇯🇵 日本 (Japan) 29 - 公海节点
+  type: vmess
+  server: 82.47.148.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -265,15 +302,52 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇯🇵 日本 (Japan) 26 - 公海节点
+  servername: ''
+- name: 🇯🇵 日本 (Japan) 30 - 公海节点
+  type: vmess
+  server: 82.47.148.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇯🇵 日本 (Japan) 31 - 公海节点
   type: ss
-  server: 8.216.18.167
+  server: 8.216.18.189
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 🇯🇵 日本 (Japan) 27 - 公海节点
+- name: 🇯🇵 日本 (Japan) 32 - 公海节点
+  type: vmess
+  server: 172.111.146.64
+  port: 80
+  uuid: 05b8c783-7f59-47f9-9923-06a465679f6a
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vmess/
+    headers:
+      Host: ''
+- name: 🇯🇵 日本 (Japan) 33 - 公海节点
+  type: vmess
+  server: 163.8.44.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇯🇵 日本 (Japan) 34 - 公海节点
   type: vmess
   server: 82.47.148.35
   port: 1270
@@ -283,87 +357,21 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇯🇵 日本 (Japan) 28 - 公海节点
-  type: vmess
-  server: 82.47.148.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇯🇵 日本 (Japan) 29 - 公海节点
-  type: vmess
-  server: 82.47.148.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇯🇵 日本 (Japan) 30 - 公海节点
-  type: ss
-  server: 149.88.103.207
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇯🇵 日本 (Japan) 31 - 公海节点
-  type: vmess
-  server: 82.47.148.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇯🇵 日本 (Japan) 32 - 公海节点
-  type: vmess
-  server: 82.47.148.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇯🇵 日本 (Japan) 33 - 公海节点
-  type: ss
-  server: 8.216.7.10
-  port: 6666
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 34 - 公海节点
-  type: vmess
-  server: 82.47.148.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: None
 - name: 🇯🇵 日本 (Japan) 35 - 公海节点
-  type: vmess
-  server: 82.47.148.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 79.137.199.52
+  port: 21
+  uuid: 763e2ddd-c830-4f4f-801c-f6f2c3418d4f
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev
 - name: 🇯🇵 日本 (Japan) 36 - 公海节点
   type: vmess
   server: 82.47.148.15
@@ -374,8 +382,109 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇯🇵 日本 (Japan) 37 - 公海节点
+  type: vmess
+  server: 82.47.148.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇯🇵 日本 (Japan) 38 - 公海节点
+  type: ss
+  server: 8.216.9.190
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 39 - 公海节点
+  type: ss
+  server: 8.216.8.176
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 40 - 公海节点
+  type: vless
+  server: 84.22.150.39
+  port: 7443
+  uuid: 9d5cbb90-876b-448d-9874-27ab35bae6e7
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: woc0zvrf11w2endu.dphdlc1u77bs3y4kvussbuap4p576f1ws7igthq8zbf3.workers.dev
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: woc0zvrf11w2endu.dphdlc1u77bs3y4kvussbuap4p576f1ws7igthq8zbf3.workers.dev
+- name: 🇯🇵 日本 (Japan) 41 - 公海节点
+  type: vmess
+  server: 82.47.148.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇯🇵 日本 (Japan) 42 - 公海节点
+  type: vmess
+  server: 82.47.148.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.47.148.6
+- name: 🇯🇵 日本 (Japan) 43 - 公海节点
+  type: vmess
+  server: 161.33.20.255
+  port: 8880
+  uuid: e0856508-d693-450a-a099-455091dc4f25
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: e0856508-d693-450a-a099-455091dc4f25-vm
+    headers:
+      Host: 161.33.20.255
+- name: 🇯🇵 日本 (Japan) 44 - 公海节点
+  type: vmess
+  server: 82.47.148.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇯🇵 日本 (Japan) 45 - 公海节点
+  type: ss
+  server: 8.209.245.25
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 46 - 公海节点
+  type: ss
+  server: 8.211.130.59
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 47 - 公海节点
   type: vless
   server: 129.225.187.42
   port: 20000
@@ -387,160 +496,28 @@ proxies:
     public-key: IzT_axTKdLtbaqO-iOImSqw2y0TWb_fC-WaDCyzSVG8
   servername: www.intel.com
   client-fingerprint: firefox
-- name: 🇯🇵 日本 (Japan) 38 - 公海节点
-  type: ss
-  server: 8.216.16.102
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 39 - 公海节点
-  type: vless
-  server: 172.67.156.147
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws#TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=512
-    headers:
-      Host: jp3.yohototo.top
-- name: 🇯🇵 日本 (Japan) 40 - 公海节点
-  type: ss
-  server: 8.216.14.94
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 41 - 公海节点
-  type: vmess
-  server: 163.8.44.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇯🇵 日本 (Japan) 42 - 公海节点
-  type: vmess
-  server: 126.25.69.241
-  port: 2082
-  uuid: 3b819471-cb38-41a8-ad11-81325bc16ee3
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /3b819471-cb38-41a8-ad11-81325bc16ee3-vm
-    headers:
-      Host: ''
-- name: 🇯🇵 日本 (Japan) 43 - 公海节点
-  type: vless
-  server: 188.114.96.3
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🇯🇵 日本 (Japan) 44 - 公海节点
-  type: vmess
-  server: 163.8.44.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇯🇵 日本 (Japan) 45 - 公海节点
-  type: vmess
-  server: 82.47.148.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇯🇵 日本 (Japan) 46 - 公海节点
-  type: ss
-  server: 8.216.15.55
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 47 - 公海节点
-  type: ss
-  server: 8.216.4.158
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
 - name: 🇯🇵 日本 (Japan) 48 - 公海节点
-  type: vless
-  server: 85.234.83.253
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 85.234.83.253
-- name: 🇯🇵 日本 (Japan) 49 - 公海节点
-  type: vmess
-  server: 82.47.148.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇯🇵 日本 (Japan) 50 - 公海节点
   type: ss
-  server: 8.216.17.52
-  port: 5555
+  server: 82.47.148.9
+  port: 19999
   cipher: aes-256-gcm
-  password: '123456'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇯🇵 日本 (Japan) 51 - 公海节点
-  type: vmess
-  server: 163.8.44.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇯🇵 日本 (Japan) 49 - 公海节点
+  type: vless
+  server: 109.120.155.155
+  port: 444
+  uuid: 99ab6748-3d57-4562-9451-843c15960b9b
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇯🇵 日本 (Japan) 52 - 公海节点
-  type: vmess
-  server: 82.47.148.35
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇯🇵 日本 (Japan) 53 - 公海节点
+  servername: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
+- name: 🇯🇵 日本 (Japan) 50 - 公海节点
   type: vmess
   server: 82.47.148.26
   port: 1270
@@ -551,6 +528,39 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
+- name: 🇯🇵 日本 (Japan) 51 - 公海节点
+  type: vmess
+  server: 82.47.148.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇯🇵 日本 (Japan) 52 - 公海节点
+  type: vmess
+  server: 163.8.44.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇯🇵 日本 (Japan) 53 - 公海节点
+  type: vmess
+  server: 82.47.148.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇯🇵 日本 (Japan) 54 - 公海节点
   type: vmess
   server: 163.8.44.8
@@ -563,13 +573,30 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
 - name: 🇯🇵 日本 (Japan) 55 - 公海节点
-  type: ss
-  server: 8.209.249.205
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
+  type: vmess
+  server: 163.8.44.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇯🇵 日本 (Japan) 56 - 公海节点
+  type: vless
+  server: 140.245.91.236
+  port: 52923
+  uuid: f6c628d0-209d-48cd-bf99-627e96138b8e
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 140.245.91.236
+- name: 🇯🇵 日本 (Japan) 57 - 公海节点
   type: vmess
   server: 163.8.44.8
   port: 1270
@@ -580,10 +607,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇯🇵 日本 (Japan) 57 - 公海节点
+- name: 🇯🇵 日本 (Japan) 58 - 公海节点
+  type: ss
+  server: 82.47.148.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇯🇵 日本 (Japan) 59 - 公海节点
   type: vmess
-  server: 82.47.148.6
-  port: 11371
+  server: 82.47.148.26
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -591,10 +625,10 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇯🇵 日本 (Japan) 58 - 公海节点
+- name: 🇯🇵 日本 (Japan) 60 - 公海节点
   type: vmess
-  server: 82.47.148.6
-  port: 11371
+  server: 82.47.148.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -602,14 +636,29 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇯🇵 日本 (Japan) 59 - 公海节点
+- name: 🇯🇵 日本 (Japan) 61 - 公海节点
   type: ss
   server: 82.47.148.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇯🇵 日本 (Japan) 60 - 公海节点
+- name: 🇯🇵 日本 (Japan) 62 - 公海节点
+  type: vmess
+  server: 161.33.20.255
+  port: 8880
+  uuid: e0856508-d693-450a-a099-455091dc4f25
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: e0856508-d693-450a-a099-455091dc4f25-vm
+    headers:
+      Host: 161.33.20.255
+- name: 🇯🇵 日本 (Japan) 63 - 公海节点
   type: vless
   server: 104.21.70.21
   port: 443
@@ -623,61 +672,21 @@ proxies:
     path: tyxyws#TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=512
     headers:
       Host: jp3.yohototo.top
-- name: 🇯🇵 日本 (Japan) 61 - 公海节点
-  type: vmess
-  server: 82.47.148.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇯🇵 日本 (Japan) 62 - 公海节点
-  type: vmess
-  server: 82.47.148.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇯🇵 日本 (Japan) 63 - 公海节点
-  type: ss
-  server: 163.8.44.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇯🇵 日本 (Japan) 64 - 公海节点
-  type: vmess
-  server: 82.47.148.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 203.137.165.164
+  port: 57554
+  uuid: 9c7501fb-4e23-44d8-9a9e-973807ae4f35
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: wkytah9k8oggj60.qzfi0skkopy875xhtc0l9pwds.workers.dev
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: wkytah9k8oggj60.qzfi0skkopy875xhtc0l9pwds.workers.dev
 - name: 🇯🇵 日本 (Japan) 65 - 公海节点
-  type: ss
-  server: 8.216.5.230
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 66 - 公海节点
-  type: ss
-  server: 8.216.6.223
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 67 - 公海节点
   type: vmess
   server: 82.47.148.33
   port: 11371
@@ -688,10 +697,35 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇯🇵 日本 (Japan) 66 - 公海节点
+  type: vless
+  server: 80.240.18.227
+  port: 10051
+  uuid: d161dcf1-fde2-44cc-b08d-d8944895e842
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev
+- name: 🇯🇵 日本 (Japan) 67 - 公海节点
+  type: vmess
+  server: 163.8.44.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇯🇵 日本 (Japan) 68 - 公海节点
   type: vmess
-  server: 82.47.148.6
-  port: 11371
+  server: 82.47.148.26
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -711,8 +745,15 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇯🇵 日本 (Japan) 70 - 公海节点
+  type: ss
+  server: 8.216.7.10
+  port: 6666
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 71 - 公海节点
   type: vmess
-  server: 82.47.148.8
+  server: 163.8.44.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -721,85 +762,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇯🇵 日本 (Japan) 71 - 公海节点
-  type: vmess
-  server: 82.47.148.35
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
 - name: 🇯🇵 日本 (Japan) 72 - 公海节点
-  type: ss
-  server: 8.211.130.59
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 73 - 公海节点
-  type: ss
-  server: 47.91.29.60
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 74 - 公海节点
-  type: vmess
-  server: 82.47.148.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇯🇵 日本 (Japan) 75 - 公海节点
-  type: ss
-  server: 8.216.9.190
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 76 - 公海节点
-  type: ss
-  server: 8.216.8.0
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 77 - 公海节点
-  type: vmess
-  server: 161.33.20.255
-  port: 8880
-  uuid: e0856508-d693-450a-a099-455091dc4f25
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /e0856508-d693-450a-a099-455091dc4f25-vm
-    headers:
-      Host: ''
-- name: 🇯🇵 日本 (Japan) 78 - 公海节点
-  type: vless
-  server: 140.245.91.236
-  port: 52923
-  uuid: f6c628d0-209d-48cd-bf99-627e96138b8e
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 140.245.91.236
-- name: 🇯🇵 日本 (Japan) 79 - 公海节点
   type: vmess
   server: 82.47.148.17
   port: 1270
@@ -809,8 +772,19 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇯🇵 日本 (Japan) 80 - 公海节点
+  servername: ''
+- name: 🇯🇵 日本 (Japan) 73 - 公海节点
+  type: vmess
+  server: 163.8.44.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇯🇵 日本 (Japan) 74 - 公海节点
   type: vmess
   server: 82.47.148.33
   port: 11371
@@ -821,18 +795,47 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇯🇵 日本 (Japan) 81 - 公海节点
-  type: ss
-  server: 8.216.9.217
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
+- name: 🇯🇵 日本 (Japan) 75 - 公海节点
+  type: vless
+  server: 188.114.96.3
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
-- name: 🇯🇵 日本 (Japan) 82 - 公海节点
+  tls: true
+  skip-cert-verify: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🇯🇵 日本 (Japan) 76 - 公海节点
   type: vmess
-  server: 161.33.20.255
-  port: 8880
-  uuid: e0856508-d693-450a-a099-455091dc4f25
+  server: 82.47.148.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇯🇵 日本 (Japan) 77 - 公海节点
+  type: vmess
+  server: 82.47.148.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇯🇵 日本 (Japan) 78 - 公海节点
+  type: vmess
+  server: 126.25.69.241
+  port: 2082
+  uuid: 3b819471-cb38-41a8-ad11-81325bc16ee3
   alterId: 0
   cipher: auto
   udp: true
@@ -840,9 +843,83 @@ proxies:
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: e0856508-d693-450a-a099-455091dc4f25-vm
+    path: /3b819471-cb38-41a8-ad11-81325bc16ee3-vm
     headers:
-      Host: 161.33.20.255
+      Host: None
+- name: 🇯🇵 日本 (Japan) 79 - 公海节点
+  type: vmess
+  server: 163.8.44.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇯🇵 日本 (Japan) 80 - 公海节点
+  type: vmess
+  server: 82.47.148.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇯🇵 日本 (Japan) 81 - 公海节点
+  type: vless
+  server: 5.75.195.83
+  port: 56879
+  uuid: f8847ac2-e586-400f-841b-00081ea4592e
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: 9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev
+- name: 🇯🇵 日本 (Japan) 82 - 公海节点
+  type: vless
+  server: 85.234.83.253
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 85.234.83.253
+- name: 🇯🇵 日本 (Japan) 83 - 公海节点
+  type: ss
+  server: 8.216.18.167
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 84 - 公海节点
+  type: vmess
+  server: 82.47.148.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇯🇵 日本 (Japan) 85 - 公海节点
+  type: vmess
+  server: 82.47.148.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -930,6 +1007,9 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 80 - 公海节点
   - 🇯🇵 日本 (Japan) 81 - 公海节点
   - 🇯🇵 日本 (Japan) 82 - 公海节点
+  - 🇯🇵 日本 (Japan) 83 - 公海节点
+  - 🇯🇵 日本 (Japan) 84 - 公海节点
+  - 🇯🇵 日本 (Japan) 85 - 公海节点
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -1017,5 +1097,8 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 80 - 公海节点
   - 🇯🇵 日本 (Japan) 81 - 公海节点
   - 🇯🇵 日本 (Japan) 82 - 公海节点
+  - 🇯🇵 日本 (Japan) 83 - 公海节点
+  - 🇯🇵 日本 (Japan) 84 - 公海节点
+  - 🇯🇵 日本 (Japan) 85 - 公海节点
 rules:
 - MATCH,PROXIES
