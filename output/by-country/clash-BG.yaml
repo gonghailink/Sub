@@ -13,6 +13,17 @@ proxies:
   udp: true
 - name: 🇧🇬 BG 02 - 公海节点
   type: vmess
+  server: 82.22.99.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.22.99.17
+- name: 🇧🇬 BG 03 - 公海节点
+  type: vmess
   server: 82.22.99.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -22,17 +33,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇧🇬 BG 03 - 公海节点
-  type: vmess
-  server: 82.22.99.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
 - name: 🇧🇬 BG 04 - 公海节点
   type: vmess
   server: 82.22.99.15
@@ -43,40 +43,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.22.99.15
-- name: 🇧🇬 BG 05 - 公海节点
-  type: vmess
-  server: 82.22.99.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
   servername: ''
-- name: 🇧🇬 BG 06 - 公海节点
-  type: vmess
-  server: 82.22.99.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇬 BG 07 - 公海节点
-  type: vmess
-  server: 82.22.99.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.22.99.17
 proxy-groups:
 - name: PROXIES
   type: select
@@ -86,9 +53,6 @@ proxy-groups:
   - 🇧🇬 BG 02 - 公海节点
   - 🇧🇬 BG 03 - 公海节点
   - 🇧🇬 BG 04 - 公海节点
-  - 🇧🇬 BG 05 - 公海节点
-  - 🇧🇬 BG 06 - 公海节点
-  - 🇧🇬 BG 07 - 公海节点
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -98,8 +62,5 @@ proxy-groups:
   - 🇧🇬 BG 02 - 公海节点
   - 🇧🇬 BG 03 - 公海节点
   - 🇧🇬 BG 04 - 公海节点
-  - 🇧🇬 BG 05 - 公海节点
-  - 🇧🇬 BG 06 - 公海节点
-  - 🇧🇬 BG 07 - 公海节点
 rules:
 - MATCH,PROXIES
